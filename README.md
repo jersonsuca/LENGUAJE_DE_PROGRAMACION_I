@@ -3,7 +3,7 @@
 Programas del curso EST303.
 
 - **Estudiante:** Jerson Esnayder Suca Lerma
-- **Código:** 25673
+- **Código:** 256731
 - **Docente:** Leonel Coyla Idme
 - **Semestre:** 3er semestre, grupo A (2026)
 - **Universidad:** Universidad Nacional del Altiplano
